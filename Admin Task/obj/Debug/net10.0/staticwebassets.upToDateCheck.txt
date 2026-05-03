@@ -1,0 +1,187 @@
+wwwroot\assets\css\animated.css
+wwwroot\assets\css\fontawesome.css
+wwwroot\assets\css\images\about-dec-v2.png
+wwwroot\assets\css\images\about-dec-v3.png
+wwwroot\assets\css\images\about-dec.png
+wwwroot\assets\css\images\about-right-dec.jpg
+wwwroot\assets\css\images\author-post.jpg
+wwwroot\assets\css\images\blog-left-dec.jpg
+wwwroot\assets\css\images\blog-post-01.jpg
+wwwroot\assets\css\images\blog-post-02.jpg
+wwwroot\assets\css\images\blog-post-03.jpg
+wwwroot\assets\css\images\blog-post-04.jpg
+wwwroot\assets\css\images\contact-bottom-right-v2.png
+wwwroot\assets\css\images\contact-bottom-right-v3.png
+wwwroot\assets\css\images\contact-bottom-right.png
+wwwroot\assets\css\images\contact-dec-v2.png
+wwwroot\assets\css\images\contact-dec-v3.png
+wwwroot\assets\css\images\contact-dec.png
+wwwroot\assets\css\images\contact-top-right-v2.png
+wwwroot\assets\css\images\contact-top-right-v3.png
+wwwroot\assets\css\images\contact-top-right.png
+wwwroot\assets\css\images\demo-1.jpg
+wwwroot\assets\css\images\demo-2.jpg
+wwwroot\assets\css\images\demo-3.jpg
+wwwroot\assets\css\images\email-icon.png
+wwwroot\assets\css\images\footer-bg-v2.jpg
+wwwroot\assets\css\images\footer-bg-v3.jpg
+wwwroot\assets\css\images\footer-bg.jpg
+wwwroot\assets\css\images\location-icon.png
+wwwroot\assets\css\images\logo-v1.png
+wwwroot\assets\css\images\logo-v2.png
+wwwroot\assets\css\images\logo-v3.png
+wwwroot\assets\css\images\phone-icon.png
+wwwroot\assets\css\images\portfolio-01.jpg
+wwwroot\assets\css\images\portfolio-02.jpg
+wwwroot\assets\css\images\portfolio-03.jpg
+wwwroot\assets\css\images\portfolio-04.jpg
+wwwroot\assets\css\images\portfolio-left-dec.jpg
+wwwroot\assets\css\images\portfolio-right-dec.jpg
+wwwroot\assets\css\images\quote-bg-v2.jpg
+wwwroot\assets\css\images\quote-bg-v3.jpg
+wwwroot\assets\css\images\quote-bg.jpg
+wwwroot\assets\css\images\service-icon-01.png
+wwwroot\assets\css\images\service-icon-02.png
+wwwroot\assets\css\images\service-icon-03.png
+wwwroot\assets\css\images\service-icon-04.png
+wwwroot\assets\css\images\services-image-02.jpg
+wwwroot\assets\css\images\services-image-03.jpg
+wwwroot\assets\css\images\services-image-04.jpg
+wwwroot\assets\css\images\services-image.jpg
+wwwroot\assets\css\images\services-left-dec.jpg
+wwwroot\assets\css\images\services-right-dec.jpg
+wwwroot\assets\css\images\slider-dec-v2.png
+wwwroot\assets\css\images\slider-dec-v3.png
+wwwroot\assets\css\images\slider-dec.png
+wwwroot\assets\css\images\slider-left-dec.jpg
+wwwroot\assets\css\images\slider-right-dec.jpg
+wwwroot\assets\css\js\animation.js
+wwwroot\assets\css\js\custom.js
+wwwroot\assets\css\js\imagesloaded.js
+wwwroot\assets\css\js\isotope.js
+wwwroot\assets\css\js\owl-carousel.js
+wwwroot\assets\css\js\tabs.js
+wwwroot\assets\css\owl.css
+wwwroot\assets\css\templatemo-digimedia-v1.css
+wwwroot\assets\css\templatemo-digimedia-v2.css
+wwwroot\assets\css\templatemo-digimedia-v3.css
+wwwroot\assets\fonts\Flaticon.woff
+wwwroot\assets\fonts\flexslider-icon.eot
+wwwroot\assets\fonts\flexslider-icon.svg
+wwwroot\assets\fonts\flexslider-icon.ttf
+wwwroot\assets\fonts\flexslider-icon.woff
+wwwroot\assets\fonts\fontawesome-webfont.eot
+wwwroot\assets\fonts\fontawesome-webfont.svg
+wwwroot\assets\fonts\fontawesome-webfont.ttf
+wwwroot\assets\fonts\fontawesome-webfont.woff
+wwwroot\assets\fonts\fontawesome-webfont.woff2
+wwwroot\assets\fonts\FontAwesome.otf
+wwwroot\assets\fonts\slick.eot
+wwwroot\assets\fonts\slick.svg
+wwwroot\assets\fonts\slick.ttf
+wwwroot\assets\fonts\slick.woff
+wwwroot\assets\images\about-dec-v2.png
+wwwroot\assets\images\about-dec-v3.png
+wwwroot\assets\images\about-dec.png
+wwwroot\assets\images\about-right-dec.jpg
+wwwroot\assets\images\author-post.jpg
+wwwroot\assets\images\blog-left-dec.jpg
+wwwroot\assets\images\blog-post-01.jpg
+wwwroot\assets\images\blog-post-02.jpg
+wwwroot\assets\images\blog-post-03.jpg
+wwwroot\assets\images\blog-post-04.jpg
+wwwroot\assets\images\contact-bottom-right-v2.png
+wwwroot\assets\images\contact-bottom-right-v3.png
+wwwroot\assets\images\contact-bottom-right.png
+wwwroot\assets\images\contact-dec-v2.png
+wwwroot\assets\images\contact-dec-v3.png
+wwwroot\assets\images\contact-dec.png
+wwwroot\assets\images\contact-top-right-v2.png
+wwwroot\assets\images\contact-top-right-v3.png
+wwwroot\assets\images\contact-top-right.png
+wwwroot\assets\images\demo-1.jpg
+wwwroot\assets\images\demo-2.jpg
+wwwroot\assets\images\demo-3.jpg
+wwwroot\assets\images\email-icon.png
+wwwroot\assets\images\footer-bg-v2.jpg
+wwwroot\assets\images\footer-bg-v3.jpg
+wwwroot\assets\images\footer-bg.jpg
+wwwroot\assets\images\location-icon.png
+wwwroot\assets\images\logo-v1.png
+wwwroot\assets\images\logo-v2.png
+wwwroot\assets\images\logo-v3.png
+wwwroot\assets\images\phone-icon.png
+wwwroot\assets\images\portfolio-01.jpg
+wwwroot\assets\images\portfolio-02.jpg
+wwwroot\assets\images\portfolio-03.jpg
+wwwroot\assets\images\portfolio-04.jpg
+wwwroot\assets\images\portfolio-left-dec.jpg
+wwwroot\assets\images\portfolio-right-dec.jpg
+wwwroot\assets\images\quote-bg-v2.jpg
+wwwroot\assets\images\quote-bg-v3.jpg
+wwwroot\assets\images\quote-bg.jpg
+wwwroot\assets\images\service-icon-01.png
+wwwroot\assets\images\service-icon-02.png
+wwwroot\assets\images\service-icon-03.png
+wwwroot\assets\images\service-icon-04.png
+wwwroot\assets\images\services-image-02.jpg
+wwwroot\assets\images\services-image-03.jpg
+wwwroot\assets\images\services-image-04.jpg
+wwwroot\assets\images\services-image.jpg
+wwwroot\assets\images\services-left-dec.jpg
+wwwroot\assets\images\services-right-dec.jpg
+wwwroot\assets\images\slider-dec-v2.png
+wwwroot\assets\images\slider-dec-v3.png
+wwwroot\assets\images\slider-dec.png
+wwwroot\assets\images\slider-left-dec.jpg
+wwwroot\assets\images\slider-right-dec.jpg
+wwwroot\assets\js\animation.js
+wwwroot\assets\js\custom.js
+wwwroot\assets\js\imagesloaded.js
+wwwroot\assets\js\isotope.js
+wwwroot\assets\js\owl-carousel.js
+wwwroot\assets\js\tabs.js
+wwwroot\assets\vendor\bootstrap\css\bootstrap.min.css
+wwwroot\assets\vendor\bootstrap\css\bootstrap.min.css.map
+wwwroot\assets\vendor\bootstrap\js\bootstrap.bundle.min.js
+wwwroot\assets\vendor\bootstrap\js\bootstrap.bundle.min.js.map
+wwwroot\assets\vendor\bootstrap\js\bootstrap.min.js
+wwwroot\assets\vendor\jquery\jquery.js
+wwwroot\assets\vendor\jquery\jquery.min.js
+wwwroot\assets\vendor\jquery\jquery.min.map
+wwwroot\assets\vendor\jquery\jquery.slim.js
+wwwroot\assets\vendor\jquery\jquery.slim.min.js
+wwwroot\assets\vendor\jquery\jquery.slim.min.map
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\animated.css
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\fontawesome.css
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\js\animation.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\js\custom.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\js\imagesloaded.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\js\isotope.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\js\owl-carousel.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\js\tabs.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\owl.css
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\templatemo-digimedia-v1.css
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\templatemo-digimedia-v2.css
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\css\templatemo-digimedia-v3.css
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\fonts\flexslider-icon.svg
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\fonts\fontawesome-webfont.svg
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\fonts\FontAwesome.otf
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\fonts\slick.svg
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\js\animation.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\js\custom.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\js\imagesloaded.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\js\isotope.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\js\owl-carousel.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\js\tabs.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\bootstrap\css\bootstrap.min.css
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\bootstrap\css\bootstrap.min.css.map
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\bootstrap\js\bootstrap.bundle.min.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\bootstrap\js\bootstrap.bundle.min.js.map
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\bootstrap\js\bootstrap.min.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\jquery\jquery.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\jquery\jquery.min.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\jquery\jquery.min.map
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\jquery\jquery.slim.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\jquery\jquery.slim.min.js
+C:\Users\User\source\repos\Admin Task\Admin Task\wwwroot\assets\vendor\jquery\jquery.slim.min.map
