@@ -1,0 +1,350 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Admin Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\migrations\\20260503210419_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\migrations\\20260503210419_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|c:\\users\\user\\source\\repos\\admin task\\admin task\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62B67333-E541-80D2-9BA5-3D4B85D91432}|Admin Task\\Admin Task.csproj|solutionrelative:admin task\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Admin Task\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T22:18:24.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Admin Task\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Admin Task\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T22:10:30.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Admin Task\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T22:17:01.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Admin Task\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T22:21:10.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "Admin Task\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-05T16:13:56.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Admin Task\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T22:57:59.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Admin Task\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Models\\Product.cs",
+              "RelativeToolTip": "Admin Task\\Models\\Product.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:43:45.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Admin Task\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAE0BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T22:13:51.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Admin Task\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T22:19:30.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Admin Task\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Admin Task\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T21:44:34.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Admin Task\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAAAOcBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T20:27:03.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Program.cs",
+              "RelativeDocumentMoniker": "Admin Task\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Program.cs",
+              "RelativeToolTip": "Admin Task\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:17:38.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Admin Task\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T21:13:35.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Admin Task\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAswH8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T20:27:47.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\appsettings.json",
+              "RelativeDocumentMoniker": "Admin Task\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\appsettings.json",
+              "RelativeToolTip": "Admin Task\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-03T20:23:23.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Admin Task\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Admin Task\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:23:41.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Admin Task\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "Admin Task\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:37:23.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Admin Task\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Admin Task\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T21:12:53.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260503210419_Db.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Migrations\\20260503210419_Db.cs",
+              "RelativeDocumentMoniker": "Admin Task\\Migrations\\20260503210419_Db.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Migrations\\20260503210419_Db.cs",
+              "RelativeToolTip": "Admin Task\\Migrations\\20260503210419_Db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T21:04:20.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Admin Task\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Admin Task\\Admin Task\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Admin Task\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:35:39.553Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
